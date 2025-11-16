@@ -1,0 +1,19 @@
+name = "manual-qa-agent"
+main = "src/index.ts"
+compatibility_date = "2025-11-15"
+
+[observability]
+enabled = true
+
+[[durable_objects.bindings]]
+name = "QA_ORCHESTRATOR"
+class_name = "QAOrchestrator"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["QAOrchestrator"]
+
+[vars]
+ENVIRONMENT = "development"
+LOG_LEVEL = "info"
+MAX_RETRIES = "3"
