@@ -1,0 +1,24 @@
+{
+	"name": "manual-qa-agent",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"deploy": "bunx wrangler deploy",
+		"dev": "bunx wrangler dev",
+		"start": "bunx wrangler dev",
+		"test": "bunx vitest",
+		"cf-typegen": "bunx wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"typescript": "^5.9.3",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.47.0"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "^0.69.0",
+		"@cloudflare/workers-types": "^4.20251115.0",
+		"dotenv": "^17.2.3"
+	}
+}
